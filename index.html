@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunheri — Indian jewellery, stocked in Canada. Launching soon.</title>
+<meta name="description" content="Kundan, oxidised, moti and delicate jewellery, imported in bulk and stocked in Toronto. No customs, no waiting. Join the list for first access.">
+<meta property="og:title" content="Sunheri — launching soon">
+<meta property="og:description" content="Indian jewellery, stocked in Canada. No customs, no six-week wait. Join the list.">
+<meta property="og:type" content="website">
+
+<!-- =======================================================================
+     CONNECTING THE SIGNUP FORM  (the only thing you need to edit)
+     -----------------------------------------------------------------------
+     1. In Mailchimp: Audience > Signup forms > Embedded form.
+        Copy the URL inside  <form action="...">  — it looks like
+        https://sunheri.us21.list-manage.com/subscribe/post?u=abc123&id=def456
+     2. Paste it between the quotes on the FORM_ACTION line below.
+     3. Mailchimp also wants a hidden anti-bot field. In that same embed code
+        find the input whose name starts with  b_  and paste that whole
+        name into BOT_FIELD below (e.g. b_abc123_def456).
+
+     Using Klaviyo instead? Set PROVIDER to "klaviyo" and paste your list's
+     subscribe URL into FORM_ACTION. Klaviyo's field is already handled.
+
+     Until FORM_ACTION is filled in, the form politely says it isn't live yet
+     rather than pretending to collect addresses.
+     ======================================================================= -->
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --ind:#1F2D5C; --ind-d:#121A38; --gold:#E0A32E; --gold-l:#F0C468;
+  --cream:#F6F1E6; --mute:#9BA1BA; --line:rgba(224,163,46,.28);
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ind-d);color:var(--cream);font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.12}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+input{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:3.5rem 6vw 3rem;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%;opacity:.42}
+.hero .scrim{position:absolute;inset:0;
+  background:radial-gradient(120% 90% at 50% 35%,rgba(18,26,56,.62) 0%,rgba(18,26,56,.9) 55%,rgba(18,26,56,.99) 100%)}
+.hero .in{position:relative;max-width:620px;width:100%}
+.mark{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.5rem,5vw,2rem);letter-spacing:.42em;
+  color:var(--gold);margin-bottom:.2rem;text-indent:.42em}
+.kick{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin-bottom:2.6rem}
+h1{font-size:clamp(2.6rem,9vw,4.4rem);margin-bottom:1.1rem}
+h1 em{font-style:normal;color:var(--gold-l)}
+.sub{color:#CBD0E4;font-size:clamp(1rem,2.6vw,1.12rem);max-width:40ch;margin:0 auto 2.4rem}
+
+form{display:flex;gap:.55rem;max-width:460px;margin:0 auto;width:100%}
+form input{flex:1 1 auto;min-width:0;padding:1rem 1.1rem;border:1px solid var(--line);background:rgba(255,255,255,.05);
+  color:var(--cream);font-size:1rem}
+form input::placeholder{color:#7F87A6}
+form button{border:0;background:var(--gold);color:#121A38;padding:1rem 1.8rem;font-size:.92rem;letter-spacing:.08em;
+  transition:background .2s;white-space:nowrap}
+form button:hover{background:var(--gold-l)}
+@media(max-width:480px){form{flex-direction:column}form button{padding:.95rem}}
+.fine{font-size:.8rem;color:var(--mute);margin-top:.9rem}
+.msg{margin-top:1rem;font-size:.92rem;min-height:1.5rem;color:var(--gold-l)}
+.msg.warn{color:#F0A99B}
+
+.scroll{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);font-size:.74rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--mute);animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+@media(max-height:680px){.scroll{display:none}}
+
+/* ---------- sections ---------- */
+section{padding:5rem 6vw;max-width:1120px;margin:0 auto}
+.band{background:var(--ind);max-width:none;padding:5rem 6vw}
+.band .inner{max-width:1120px;margin:0 auto}
+.sechead{text-align:center;margin-bottom:3rem}
+.sechead h2{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:.5rem}
+.sechead p{color:var(--mute);max-width:50ch;margin:0 auto}
+.rule{width:54px;height:2px;background:var(--gold);margin:1.1rem auto 0}
+
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem}
+@media(max-width:760px){.three{grid-template-columns:1fr;gap:2rem;text-align:center}}
+.three h3{font-size:1.45rem;color:var(--gold-l);margin-bottom:.4rem}
+.three p{color:#C2C8DE;font-size:.95rem}
+
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+@media(max-width:900px){.strip{grid-template-columns:repeat(3,1fr)}}
+.strip figure{margin:0;position:relative;aspect-ratio:1;overflow:hidden;background:var(--ind)}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s,filter .6s;filter:saturate(.92)}
+.strip figure:hover img{transform:scale(1.06);filter:saturate(1.05)}
+.cap{text-align:center;color:var(--mute);font-size:.85rem;margin-top:1.2rem}
+
+.quote{text-align:center;max-width:46ch;margin:0 auto}
+.quote p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.35;color:var(--cream)}
+.quote span{display:block;margin-top:1.1rem;font-family:Jost,sans-serif;font-size:.8rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--gold)}
+
+.links{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+.links a{border:1px solid var(--line);padding:.85rem 1.9rem;font-size:.9rem;letter-spacing:.06em;transition:.22s}
+.links a:hover{border-color:var(--gold);color:var(--gold)}
+
+.tail{text-align:center;padding:4.5rem 6vw 3rem;border-top:1px solid rgba(224,163,46,.16)}
+.tail h2{font-size:clamp(1.7rem,4.5vw,2.3rem);margin-bottom:.6rem}
+.tail p{color:var(--mute);margin-bottom:2rem}
+footer{text-align:center;padding:0 6vw 3rem;color:#6F7694;font-size:.78rem}
+footer img{width:62px;margin:0 auto 1.2rem;opacity:.85}
+footer .row{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img class="bg" src="img/necklaces-04.jpg" alt="">
+  <div class="scrim"></div>
+  <div class="in">
+    <div class="mark">SUNHERI</div>
+    <div class="kick">sunheri.ca · launching soon</div>
+    <h1>Something <em>golden</em><br>is on its way</h1>
+    <p class="sub">Kundan, oxidised, moti and delicate jewellery — chosen in India, stocked in Toronto. No customs forms. No six-week wait.</p>
+    <form id="wl" novalidate>
+      <input type="email" id="em" name="EMAIL" placeholder="you@email.com" autocomplete="email" required aria-label="Email address">
+      <button type="submit">Join the list</button>
+    </form>
+    <p class="fine">First access on launch day, and the drops before they hit the group. Nothing else, ever.</p>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </div>
+  <div class="scroll">Scroll</div>
+</div>
+
+<section class="band">
+  <div class="inner">
+    <div class="sechead">
+      <h2>What's coming</h2>
+      <p>Two generations of the family in the trade, finally with a shop front.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="three">
+      <div>
+        <h3>The pieces</h3>
+        <p>Jhumkas. Kundan bridal sets. Oxidised payal. Mangalsutras light enough for a working day. Imitation and fashion jewellery — made to be worn, not insured.</p>
+      </div>
+      <div>
+        <h3>The prices</h3>
+        <p>Everyday pieces from around twenty-five dollars, in stock and ready to go. Bridal and statement sets are made to order from three hundred, matched to your colours, with the lead time given to you up front.</p>
+      </div>
+      <div>
+        <h3>The shipping</h3>
+        <p>We import in bulk, clear customs ourselves and hold stock in Toronto. Your parcel is a domestic one: out in a day, here in a few, nothing owing at the door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="strip">
+    <figure><img src="img/necklaces-04.jpg" alt="Kundan bridal necklace set" loading="lazy"></figure>
+    <figure><img src="img/earrings-02.jpg" alt="Oxidised tassel jhumkas" loading="lazy"></figure>
+    <figure><img src="img/bangles-01.jpg" alt="Ruby and emerald gold kada" loading="lazy"></figure>
+    <figure><img src="img/necklaces-08.jpg" alt="Moti rani haar set" loading="lazy"></figure>
+    <figure><img src="img/anklets-03.jpg" alt="Silver payal" loading="lazy"></figure>
+    <figure><img src="img/bangles-05.jpg" alt="Kundan bangle pair" loading="lazy"></figure>
+  </div>
+  <p class="cap">A few of the first pieces. The full collection opens to the list first.</p>
+</section>
+
+<section class="band">
+  <div class="inner quote">
+    <p>“Nobody should pay twelve dollars of duty on a forty dollar pair of earrings, or wait five weeks to find out the colour was wrong.”</p>
+    <span>Why Sunheri exists</span>
+  </div>
+</section>
+
+<div class="tail">
+  <h2>Until then, we're on Instagram</h2>
+  <p>New pieces, styling, and the occasional look at what's landing next.</p>
+  <div class="links">
+    <a href="https://instagram.com/sunheri.ca" target="_blank" rel="noopener">@sunheri.ca</a>
+    <a href="#wl" onclick="document.getElementById('em').focus();return false">Join the list</a>
+    <a href="mailto:sunheri.ca@gmail.com">sunheri.ca@gmail.com</a>
+  </div>
+</div>
+
+<footer>
+  <img src="img/logo-mark.png" alt="Sunheri">
+  <div class="row"><span>© 2026 Sunheri · Toronto, Canada</span></div>
+  <div class="row" style="margin-top:.3rem"><span>Imitation and fashion jewellery · sunheri.ca</span></div>
+</footer>
+
+<script>
+/* ======== EDIT THESE TWO LINES TO GO LIVE ======== */
+const FORM_ACTION = "";              // paste your Mailchimp or Klaviyo POST url here
+const BOT_FIELD   = "";              // Mailchimp only: the hidden field named b_xxxx_yyyy
+const PROVIDER    = "mailchimp";     // "mailchimp" or "klaviyo"
+/* ================================================= */
+
+const form = document.getElementById('wl');
+const em   = document.getElementById('em');
+const msg  = document.getElementById('msg');
+
+function say(text, warn){
+  msg.textContent = text;
+  msg.className = warn ? 'msg warn' : 'msg';
+}
+
+if (FORM_ACTION) {
+  form.action = FORM_ACTION;
+  form.method = 'post';
+  form.target = '_blank';
+  em.name = PROVIDER === 'klaviyo' ? 'email' : 'EMAIL';
+  if (PROVIDER === 'mailchimp' && BOT_FIELD) {
+    const hp = document.createElement('input');
+    hp.type = 'text'; hp.name = BOT_FIELD; hp.tabIndex = -1; hp.value = '';
+    hp.setAttribute('aria-hidden','true');
+    hp.style.cssText = 'position:absolute;left:-5000px';
+    form.appendChild(hp);
+  }
+  form.addEventListener('submit', e => {
+    if (!em.checkValidity()) { e.preventDefault(); say("That email doesn't look right — mind checking it?", true); return; }
+    say("Thank you — you're on the list.");
+    setTimeout(() => { form.reset(); }, 400);
+  });
+} else {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!em.checkValidity()) { say("That email doesn't look right — mind checking it?", true); return; }
+    say("The list isn't connected yet, so this address wasn't saved. Email sunheri.ca@gmail.com and we'll add you by hand.", true);
+  });
+}
+</script>
+</body>
+</html>
