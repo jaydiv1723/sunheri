@@ -10,21 +10,12 @@
 <meta property="og:type" content="website">
 
 <!-- =======================================================================
-     CONNECTING THE SIGNUP FORM  (the only thing you need to edit)
+     CONNECTING THE WAITLIST  (the only thing you need to edit)
      -----------------------------------------------------------------------
-     1. In Mailchimp: Audience > Signup forms > Embedded form.
-        Copy the URL inside  <form action="...">  — it looks like
-        https://sunheri.us21.list-manage.com/subscribe/post?u=abc123&id=def456
-     2. Paste it between the quotes on the FORM_ACTION line below.
-     3. Mailchimp also wants a hidden anti-bot field. In that same embed code
-        find the input whose name starts with  b_  and paste that whole
-        name into BOT_FIELD below (e.g. b_abc123_def456).
-
-     Using Klaviyo instead? Set PROVIDER to "klaviyo" and paste your list's
-     subscribe URL into FORM_ACTION. Klaviyo's field is already handled.
-
-     Until FORM_ACTION is filled in, the form politely says it isn't live yet
-     rather than pretending to collect addresses.
+     One value, near the bottom of this file, in the block marked
+     "THE WAITLIST" — a pre-filled link from your Google Form.
+     Until it is filled in, the form tells visitors honestly that the
+     list isn't connected rather than pretending to save their address.
      ======================================================================= -->
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
@@ -114,18 +105,45 @@ footer .row{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
 </head>
 <body>
 
+<!-- ══════════════════════════════════════════════════════════════════
+     HOW TO EDIT THIS PAGE
+
+     Every bit of text you can change is marked below with a comment
+     that starts with  EDIT:  — search the file for "EDIT:" to jump
+     between them.
+
+     The rule: change the words, leave the pointy brackets alone.
+
+       <p>Change these words</p>        <-- safe
+       <p>Change these words            <-- broken, the closing </p> is gone
+
+     Editing on github.com: open index.html, click the pencil, make the
+     change, use the Preview tab to check it, then Commit changes. The
+     live site updates in about a minute. If something looks wrong, open
+     the Commits list, click the bad commit and press Revert — nothing
+     is ever permanently broken.
+
+     After it goes live, hard-refresh (Cmd+Shift+R) or you'll see the
+     old cached version and think it didn't work.
+     ══════════════════════════════════════════════════════════════════ -->
+
 <div class="hero">
   <img class="bg" src="img/necklaces-04.jpg" alt="">
   <div class="scrim"></div>
   <div class="in">
+    <!-- EDIT: the small line under the logo -->
     <div class="mark">SUNHERI</div>
     <div class="kick">sunheri.ca · launching soon</div>
+    <!-- EDIT: the big headline. <em> makes a word gold. <br> starts a new line. -->
     <h1>Something <em>golden</em><br>is on its way</h1>
+    <!-- EDIT: the sentence under the headline -->
     <p class="sub">Kundan, oxidised, moti and delicate jewellery — chosen in India, stocked in Toronto. No customs forms. No six-week wait.</p>
     <form id="wl" novalidate>
       <input type="email" id="em" name="EMAIL" placeholder="you@email.com" autocomplete="email" required aria-label="Email address">
+      <!-- EDIT: the button wording -->
       <button type="submit">Join the list</button>
     </form>
+    <!-- EDIT: the small print under the signup box -->
     <p class="fine">First access on launch day, and the drops before they hit the group. Nothing else, ever.</p>
     <p class="msg" id="msg" role="status" aria-live="polite"></p>
   </div>
@@ -135,10 +153,12 @@ footer .row{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
 <section class="band">
   <div class="inner">
     <div class="sechead">
+      <!-- EDIT: this section's heading and the line under it -->
       <h2>What's coming</h2>
       <p>Two generations of the family in the trade, finally with a shop front.</p>
       <div class="rule"></div>
     </div>
+    <!-- EDIT: the three columns. Keep each one inside its own <div>. -->
     <div class="three">
       <div>
         <h3>The pieces</h3>
@@ -165,19 +185,24 @@ footer .row{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
     <figure><img src="img/anklets-03.jpg" alt="Silver payal" loading="lazy"></figure>
     <figure><img src="img/bangles-05.jpg" alt="Kundan bangle pair" loading="lazy"></figure>
   </div>
+  <!-- EDIT: the caption under the row of photos -->
   <p class="cap">A few of the first pieces. The full collection opens to the list first.</p>
 </section>
 
 <section class="band">
   <div class="inner quote">
+    <!-- EDIT: the pull quote and the small line beneath it -->
     <p>“Nobody should pay twelve dollars of duty on a forty dollar pair of earrings, or wait five weeks to find out the colour was wrong.”</p>
     <span>Why Sunheri exists</span>
   </div>
 </section>
 
 <div class="tail">
+  <!-- EDIT: the closing section -->
   <h2>Until then, we're on Instagram</h2>
   <p>New pieces, styling, and the occasional look at what's landing next.</p>
+  <!-- EDIT: your links. Change BOTH the address in href="..." and the words
+       people see, or the button will say one thing and go somewhere else. -->
   <div class="links">
     <a href="https://instagram.com/sunheri.ca" target="_blank" rel="noopener">@sunheri.ca</a>
     <a href="#wl" onclick="document.getElementById('em').focus();return false">Join the list</a>
@@ -187,50 +212,99 @@ footer .row{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
 
 <footer>
   <img src="img/logo-mark.png" alt="Sunheri">
+  <!-- EDIT: the two footer lines -->
   <div class="row"><span>© 2026 Sunheri · Toronto, Canada</span></div>
   <div class="row" style="margin-top:.3rem"><span>Imitation and fashion jewellery · sunheri.ca</span></div>
 </footer>
 
 <script>
-/* ======== EDIT THESE TWO LINES TO GO LIVE ======== */
-const FORM_ACTION = "";              // paste your Mailchimp or Klaviyo POST url here
-const BOT_FIELD   = "";              // Mailchimp only: the hidden field named b_xxxx_yyyy
-const PROVIDER    = "mailchimp";     // "mailchimp" or "klaviyo"
-/* ================================================= */
+/* ══════════════════════════════════════════════════════════════════
+   THE WAITLIST — paste ONE value here and the form goes live.
+
+   Step 1. Make the form (about two minutes)
+     forms.google.com → Blank form
+     Title it "Sunheri waitlist".
+     Change the first question to Short answer, name it "Email",
+     and switch Required on. Delete any other questions.
+
+   Step 2. Get the pre-filled link
+     Top-right three-dot menu → "Get pre-filled link"
+     Type  test@example.com  into the Email box → Get link → Copy link.
+
+   Step 3. Paste that whole link between the quotes below.
+     It looks like:
+       https://docs.google.com/forms/d/e/1FAIpQLSd.../viewform?usp=pp_url&entry.1234567890=test@example.com
+     Everything needed is inside it — don't trim anything off.
+
+   Step 4. Commit, wait a minute, hard-refresh the site.
+
+   Responses land in your form's Responses tab, and in a Google Sheet
+   if you click the Sheets icon there. Nobody else can see them.
+   ══════════════════════════════════════════════════════════════════ */
+
+const PREFILL_LINK = "";
+
+/* ═══ nothing below here needs editing ═════════════════════════════ */
 
 const form = document.getElementById('wl');
 const em   = document.getElementById('em');
 const msg  = document.getElementById('msg');
+let busy = false;
 
 function say(text, warn){
   msg.textContent = text;
   msg.className = warn ? 'msg warn' : 'msg';
 }
 
-if (FORM_ACTION) {
-  form.action = FORM_ACTION;
-  form.method = 'post';
-  form.target = '_blank';
-  em.name = PROVIDER === 'klaviyo' ? 'email' : 'EMAIL';
-  if (PROVIDER === 'mailchimp' && BOT_FIELD) {
-    const hp = document.createElement('input');
-    hp.type = 'text'; hp.name = BOT_FIELD; hp.tabIndex = -1; hp.value = '';
-    hp.setAttribute('aria-hidden','true');
-    hp.style.cssText = 'position:absolute;left:-5000px';
-    form.appendChild(hp);
-  }
-  form.addEventListener('submit', e => {
-    if (!em.checkValidity()) { e.preventDefault(); say("That email doesn't look right — mind checking it?", true); return; }
-    say("Thank you — you're on the list.");
-    setTimeout(() => { form.reset(); }, 400);
-  });
-} else {
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    if (!em.checkValidity()) { say("That email doesn't look right — mind checking it?", true); return; }
-    say("The list isn't connected yet, so this address wasn't saved. Email sunheri.ca@gmail.com and we'll add you by hand.", true);
-  });
+/* Pulls the form id and the answer-field id out of the pre-filled link. */
+function readLink(link){
+  if (!link) return null;
+  const id    = link.match(/\/forms\/d\/e\/([^/?#]+)/);
+  const field = link.match(/[?&](entry\.\d+)=/);
+  if (!id || !field) return null;
+  return {
+    url:   'https://docs.google.com/forms/d/e/' + id[1] + '/formResponse',
+    field: field[1]
+  };
 }
+
+const TARGET = readLink(PREFILL_LINK);
+const HELP   = " Try again in a moment, or email sunheri.ca@gmail.com and we'll add you by hand.";
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (busy) return;
+
+  const address = em.value.trim();
+  if (!address || !em.checkValidity()) {
+    say("That email doesn't look right — mind checking it?", true);
+    em.focus();
+    return;
+  }
+  if (!TARGET) {
+    say(PREFILL_LINK
+      ? "That waitlist link isn't quite right, so this address wasn't saved. Email sunheri.ca@gmail.com and we'll add you by hand."
+      : "The list isn't connected yet, so this address wasn't saved. Email sunheri.ca@gmail.com and we'll add you by hand.", true);
+    return;
+  }
+
+  busy = true;
+  say('One moment…');
+
+  const body = new URLSearchParams();
+  body.append(TARGET.field, address);
+
+  try {
+    /* no-cors: the answer is recorded, the page never moves. */
+    await fetch(TARGET.url, { method: 'POST', mode: 'no-cors', body });
+    form.reset();
+    say("You're in — check your inbox, there's a note from us already.");
+  } catch (err) {
+    say("Couldn't reach the list just now." + HELP, true);
+  } finally {
+    busy = false;
+  }
+});
 </script>
 </body>
 </html>
