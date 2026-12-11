@@ -298,7 +298,8 @@ form.addEventListener('submit', async e => {
     /* no-cors: the answer is recorded, the page never moves. */
     await fetch(TARGET.url, { method: 'POST', mode: 'no-cors', body });
     form.reset();
-    say("You're in — check your inbox, there's a note from us already.");
+        say("You're in. A welcome note is on its way \u2014 if it's not in your inbox, "
+      + "check your spam folder and mark it 'not spam' so you don't miss launch day.");
   } catch (err) {
     say("Couldn't reach the list just now." + HELP, true);
   } finally {
