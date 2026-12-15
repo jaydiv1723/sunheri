@@ -1,0 +1,18 @@
+# sunheri.ca — every search engine and AI search tool is welcome to read this site.
+User-agent: *
+Allow: /
+
+# AI search crawlers, named so it's clear they're allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://sunheri.ca/sitemap.xml
